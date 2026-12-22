@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Dec 21, 2026 09:24:32 AM</span></a>
+<a href="#"><span class="badge badge-primary">Dec 22, 2026 09:22:28 AM</span></a>
 </li>
 </ul>
 </div>
@@ -45,11 +45,6 @@
 <li class="nav-item dropdown" onclick="toggleView('test-view')">
 <a id="nav-test" class="dropdown-toggle" href="#">
 <span class="ico"><i class="fa fa-list"></i></span>
-</a>
-</li>
-<li class="nav-item dropdown" onclick="toggleView('exception-view')">
-<a id="nav-exception" class="dropdown-toggle" href="#">
-<span class="ico"><i class="fa fa-bug"></i></span>
 </a>
 </li>
 <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
@@ -71,7 +66,7 @@
 <li class="dropdown">
 <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
 <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
-<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
 <a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning"></span></a>
 <div class="dropdown-divider"></div>
 <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
@@ -87,7 +82,7 @@
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:24:32 AM</span> / <span>00:00:35:836</span>
+              <span>9:22:28 AM</span> / <span>00:00:10:693</span>
               <span class="badge warning-bg log float-right">Warning</span>
             </p>
           </div>
@@ -96,9 +91,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:24:32 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:25:08 AM</span>
-<span class='badge badge-default'>00:00:35:836</span>
+<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
+<span class='badge badge-danger'>12.22.2026 9:22:39 AM</span>
+<span class='badge badge-default'>00:00:10:693</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -111,16 +106,24 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:25:08 AM</td>
+        <td>9:22:39 AM</td>
         <td>
           Test failed. Retry scheduled.
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>9:25:08 AM</td>
+        <td>9:22:39 AM</td>
         <td>
-          Failure reason: java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
+          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
+  (Session info: chrome=159.0.8154.58)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [67601bb6a92e7e0b4f94373a98da77ec, clickElement {id=f.F2C3B8173068128F9673D65B2656615D.d.FF355B9F5FD3B5CC911AD5B554CFD38D.e.118}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45981}, goog:processID: 2615, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:45981/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on linux (67601bb6a92e7e0b4f94373a98da77ec)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
+Session ID: 67601bb6a92e7e0b4f94373a98da77ec
         </td>
       </tr>
   </tbody>
@@ -128,25 +131,25 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="warning" test-id="1"
+        <li class="test-item"  status="pass" test-id="1"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:24:32 AM</span> / <span>00:00:07:311</span>
-              <span class="badge warning-bg log float-right">Warning</span>
+              <span>9:22:28 AM</span> / <span>00:00:11:549</span>
+              <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:24:32 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:24:39 AM</span>
-<span class='badge badge-default'>00:00:07:311</span>
+<h5 class="test-status text-pass">commerceTestCase</h5>
+<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
+<span class='badge badge-danger'>12.22.2026 9:22:40 AM</span>
+<span class='badge badge-default'>00:00:11:549</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -158,25 +161,10 @@
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:24:39 AM</td>
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:22:40 AM</td>
         <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:24:39 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
-  (Session info: chrome=159.0.8154.58)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [e667bff30d2689a0786c9b0cfb545ff4, clickElement {id=f.2FC276FB112EF151BC48667C76032C8A.d.78F521B082157D97A40584CBBF73AAC8.e.115}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35007}, goog:processID: 2390, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35007/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on linux (e667bff30d2689a0786c9b0cfb545ff4)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
-Session ID: e667bff30d2689a0786c9b0cfb545ff4
+          Test Passed
         </td>
       </tr>
   </tbody>
@@ -184,25 +172,25 @@ Session ID: e667bff30d2689a0786c9b0cfb545ff4
 </div>
           </div>
         </li>
-        <li class="test-item"  status="warning" test-id="2"
+        <li class="test-item"  status="pass" test-id="2"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:24:32 AM</span> / <span>00:00:35:731</span>
-              <span class="badge warning-bg log float-right">Warning</span>
+              <span>9:22:28 AM</span> / <span>00:00:11:838</span>
+              <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:24:32 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:25:08 AM</span>
-<span class='badge badge-default'>00:00:35:731</span>
+<h5 class="test-status text-pass">commerceTestCase</h5>
+<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
+<span class='badge badge-danger'>12.22.2026 9:22:40 AM</span>
+<span class='badge badge-default'>00:00:11:838</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -214,17 +202,10 @@ Session ID: e667bff30d2689a0786c9b0cfb545ff4
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:25:08 AM</td>
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:22:40 AM</td>
         <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:25:08 AM</td>
-        <td>
-          Failure reason: java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
+          Test Passed
         </td>
       </tr>
   </tbody>
@@ -232,25 +213,25 @@ Session ID: e667bff30d2689a0786c9b0cfb545ff4
 </div>
           </div>
         </li>
-        <li class="test-item"  status="warning" test-id="4"
+        <li class="test-item"  status="pass" test-id="4"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:24:40 AM</span> / <span>00:00:06:020</span>
-              <span class="badge warning-bg log float-right">Warning</span>
+              <span>9:22:40 AM</span> / <span>00:00:07:645</span>
+              <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:24:40 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:24:46 AM</span>
-<span class='badge badge-default'>00:00:06:020</span>
+<h5 class="test-status text-pass">commerceTestCase</h5>
+<span class='badge badge-success'>12.22.2026 9:22:40 AM</span>
+<span class='badge badge-danger'>12.22.2026 9:22:48 AM</span>
+<span class='badge badge-default'>00:00:07:645</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -262,333 +243,10 @@ Session ID: e667bff30d2689a0786c9b0cfb545ff4
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:24:46 AM</td>
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:22:48 AM</td>
         <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:24:46 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
-  (Session info: chrome=159.0.8154.58)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [75394d0f8a24763445b10dfa23408f4e, clickElement {id=f.79818DADF622E21FCD3768A51B04B4DE.d.BEE614B3CDA8131267C6BDBA6708F22E.e.117}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:38625}, goog:processID: 2875, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38625/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on linux (75394d0f8a24763445b10dfa23408f4e)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
-Session ID: 75394d0f8a24763445b10dfa23408f4e
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="5"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:24:47 AM</span> / <span>00:00:06:263</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:24:47 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:24:53 AM</span>
-<span class='badge badge-default'>00:00:06:263</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div>    <div class="row mb-3"><div class="col-md-3">
-    
-
-<img data-featherlight='/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_33c4a696-c6a7-4d55-84aa-e29b1b55ba26.png' src="/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_33c4a696-c6a7-4d55-84aa-e29b1b55ba26.png">
-  
-    
-
-    </div></div>
-<div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>9:24:53 AM</td>
-        <td>
-          <textarea readonly class="code-block">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
-  (Session info: chrome=159.0.8154.58)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [ec35f7b7d21add22ffbbaa6012082944, clickElement {id=f.02A31CA938AF4B7C84C15CBA86F00CB2.d.129A2156582242335A51A6B8233EBA59.e.116}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:38067}, goog:processID: 3215, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:38067/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on linux (ec35f7b7d21add22ffbbaa6012082944)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
-Session ID: ec35f7b7d21add22ffbbaa6012082944
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at com.commerce.pages.HomePage.addProductToCart(HomePage.java:57)
-	at EcommerceTestCases.endToEndTestCaseExceldata.commerceTestCase(endToEndTestCaseExceldata.java:40)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
-	at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:105)
-	at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="warning" test-id="6"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:25:08 AM</span> / <span>00:00:34:877</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:25:08 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:25:43 AM</span>
-<span class='badge badge-default'>00:00:34:877</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:25:43 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:25:43 AM</td>
-        <td>
-          Failure reason: java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="warning" test-id="7"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:25:09 AM</span> / <span>00:00:35:319</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:25:09 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:25:44 AM</span>
-<span class='badge badge-default'>00:00:35:319</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:25:44 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:25:44 AM</td>
-        <td>
-          Failure reason: java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="8"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:25:44 AM</span> / <span>00:00:35:183</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:25:44 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:26:19 AM</span>
-<span class='badge badge-default'>00:00:35:183</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div>    <div class="row mb-3"><div class="col-md-3">
-    
-
-<img data-featherlight='/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_381f81e8-5de6-4d27-82db-96ddab027e1d.png' src="/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_381f81e8-5de6-4d27-82db-96ddab027e1d.png">
-  
-    
-
-    </div></div>
-<div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>9:26:19 AM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1590)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.commerce.pages.CartPage.getAllSelectedProduct(CartPage.java:53)
-	at EcommerceTestCases.endToEndTestCaseExceldata.commerceTestCase(endToEndTestCaseExceldata.java:44)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
-	at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:105)
-	at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</textarea>
-          
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="9"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:25:45 AM</span> / <span>00:00:35:126</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">commerceTestCase</h5>
-<span class='badge badge-success'>12.21.2026 9:25:45 AM</span>
-<span class='badge badge-danger'>12.21.2026 9:26:20 AM</span>
-<span class='badge badge-default'>00:00:35:126</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div>    <div class="row mb-3"><div class="col-md-3">
-    
-
-<img data-featherlight='/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_8ea6aeea-896c-4009-9ed4-6430d7082c37.png' src="/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_8ea6aeea-896c-4009-9ed4-6430d7082c37.png">
-  
-    
-
-    </div></div>
-<div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>9:26:20 AM</td>
-        <td>
-          <textarea readonly class="code-block">java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1590)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.commerce.pages.CartPage.getAllSelectedProduct(CartPage.java:53)
-	at EcommerceTestCases.endToEndTestCaseExceldata.commerceTestCase(endToEndTestCaseExceldata.java:44)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
-	at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:105)
-	at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</textarea>
-          
+          Test Passed
         </td>
       </tr>
   </tbody>
@@ -605,119 +263,30 @@ Session ID: ec35f7b7d21add22ffbbaa6012082944
 </div>
 <div class="test-content-detail"><div class="detail-body"></div></div>
 </div></div>
-<div class="test-wrapper row view exception-view attributes-view">
-<div class="test-list">
-<div class="test-list-tools">
-<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
-<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">2</span></a></li></ul>
-</div>
-<div class="test-list-wrapper scrollable">
-<ul class="test-list-item">
-<li class="test-item">
-<div class="test-detail">
-<span class="meta">
-<span class='badge log badge-danger'>1</span>
-</span>
-<p class="name">org.openqa.selenium.ElementClickInterceptedException</p>
-<p class="duration text-sm">1 tests</p>
-</div>
-<div class="test-contents d-none">
-<div class="info">
-<h4>org.openqa.selenium.ElementClickInterceptedException</h4>
-<span status="fail" class='badge log badge-danger'>1 failed</span>
-</div>
-<table class='table table-sm mt-4'>
-<thead>
-<tr>
-<th class="status-col">Status</th>
-<th class="timestamp-col">Timestamp</th>
-<th>TestName</th>
-</tr>
-</thead>
-<tbody>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>09:24:47 AM</td>
-<td>
-<a href="#" class="linked" test-id='5' id='5'>commerceTestCase</a>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</li>
-<li class="test-item">
-<div class="test-detail">
-<span class="meta">
-<span class='badge log badge-danger'>2</span>
-</span>
-<p class="name">java.lang.AssertionError</p>
-<p class="duration text-sm">2 tests</p>
-</div>
-<div class="test-contents d-none">
-<div class="info">
-<h4>java.lang.AssertionError</h4>
-<span status="fail" class='badge log badge-danger'>2 failed</span>
-</div>
-<table class='table table-sm mt-4'>
-<thead>
-<tr>
-<th class="status-col">Status</th>
-<th class="timestamp-col">Timestamp</th>
-<th>TestName</th>
-</tr>
-</thead>
-<tbody>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>09:25:44 AM</td>
-<td>
-<a href="#" class="linked" test-id='8' id='8'>commerceTestCase</a>
-</td>
-</tr>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>09:25:45 AM</td>
-<td>
-<a href="#" class="linked" test-id='9' id='9'>commerceTestCase</a>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</li>
-</ul>
-</div>
-</div>
-<div class="test-content scrollable">
-<div class="test-content-detail">
-<div class="detail-body"></div>
-</div>
-</div>
-</div><div class="container-fluid p-4 view dashboard-view">
+<div class="container-fluid p-4 view dashboard-view">
 <div class="row">
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Dec 21, 2026 09:24:32 AM</h3>
+<h3>Dec 22, 2026 09:22:28 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Dec 21, 2026 09:26:20 AM</h3>
+<h3>Dec 22, 2026 09:22:48 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>0</h3>
+<h3>3</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>3</h3>
+<h3>0</h3>
 </div></div>
 </div>
 </div>
@@ -733,13 +302,13 @@ Session ID: ec35f7b7d21add22ffbbaa6012082944
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='0%'>
-<b>0</b> tests passed
+<div><small data-tooltip='75%'>
+<b>3</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='33%'><b>3</b> tests failed,
-<b>0</b> skipped, <b data-tooltip='66%'>6</b> others
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='25%'>1</b> others
 </small>
 </div>
 </div>
@@ -756,10 +325,10 @@ Session ID: ec35f7b7d21add22ffbbaa6012082944
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div><small data-tooltip='60%'><b>3</b> events passed</small></div>
 <div>
-<small data-tooltip='20%'><b>3</b> events failed,
-<b data-tooltip='%'>12</b> others
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>2</b> others
 </small>
 </div>
 </div>
@@ -775,7 +344,7 @@ Session ID: ec35f7b7d21add22ffbbaa6012082944
 </div></div>
 <script>
 var timeline = {
-"commerceTestCase":35.836,"commerceTestCase":7.311,"commerceTestCase":35.731,"commerceTestCase":6.02,"commerceTestCase":6.263,"commerceTestCase":34.877,"commerceTestCase":35.319,"commerceTestCase":35.183,"commerceTestCase":35.126
+"commerceTestCase":10.693,"commerceTestCase":11.549,"commerceTestCase":11.838,"commerceTestCase":7.645
 };
 </script>
 <div class="row">
@@ -814,9 +383,9 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 0,
-failParent: 3,
-warningParent: 6,
+passParent: 3,
+failParent: 0,
+warningParent: 1,
 skipParent: 0,
 childCount: 5,
 passChild: 0,
@@ -831,11 +400,11 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 0,
-failEvents: 3,
-warningEvents: 6,
+passEvents: 3,
+failEvents: 0,
+warningEvents: 1,
 skipEvents: 0,
-infoEvents: 6
+infoEvents: 1
 };
 </script>        </div>
       </div>
