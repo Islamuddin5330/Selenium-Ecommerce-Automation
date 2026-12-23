@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Dec 22, 2026 09:22:28 AM</span></a>
+<a href="#"><span class="badge badge-primary">Dec 23, 2026 08:58:47 AM</span></a>
 </li>
 </ul>
 </div>
@@ -45,6 +45,11 @@
 <li class="nav-item dropdown" onclick="toggleView('test-view')">
 <a id="nav-test" class="dropdown-toggle" href="#">
 <span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
 </a>
 </li>
 <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
@@ -67,6 +72,7 @@
 <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
 <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
 <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
 <a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning"></span></a>
 <div class="dropdown-divider"></div>
 <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
@@ -75,103 +81,6 @@
 </ul>
 </div>    <div class="test-list-wrapper scrollable">
       <ul class="test-list-item">
-        <li class="test-item"  status="warning" test-id="3"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:22:28 AM</span> / <span>00:00:10:693</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
-<span class='badge badge-danger'>12.22.2026 9:22:39 AM</span>
-<span class='badge badge-default'>00:00:10:693</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>9:22:39 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>9:22:39 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
-  (Session info: chrome=159.0.8154.58)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [67601bb6a92e7e0b4f94373a98da77ec, clickElement {id=f.F2C3B8173068128F9673D65B2656615D.d.FF355B9F5FD3B5CC911AD5B554CFD38D.e.118}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:45981}, goog:processID: 2615, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:45981/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on linux (67601bb6a92e7e0b4f94373a98da77ec)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
-Session ID: 67601bb6a92e7e0b4f94373a98da77ec
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="1"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>9:22:28 AM</span> / <span>00:00:11:549</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">commerceTestCase</h5>
-<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
-<span class='badge badge-danger'>12.22.2026 9:22:40 AM</span>
-<span class='badge badge-default'>00:00:11:549</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>9:22:40 AM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
         <li class="test-item"  status="pass" test-id="2"
           author=""
           tag=""
@@ -179,7 +88,7 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:22:28 AM</span> / <span>00:00:11:838</span>
+              <span>8:58:47 AM</span> / <span>00:00:10:006</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -188,9 +97,9 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">commerceTestCase</h5>
-<span class='badge badge-success'>12.22.2026 9:22:28 AM</span>
-<span class='badge badge-danger'>12.22.2026 9:22:40 AM</span>
-<span class='badge badge-default'>00:00:11:838</span>
+<span class='badge badge-success'>12.23.2026 8:58:47 AM</span>
+<span class='badge badge-danger'>12.23.2026 8:58:57 AM</span>
+<span class='badge badge-default'>00:00:10:006</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -203,7 +112,7 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>9:22:40 AM</td>
+        <td>8:58:57 AM</td>
         <td>
           Test Passed
         </td>
@@ -213,14 +122,70 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 </div>
           </div>
         </li>
-        <li class="test-item"  status="pass" test-id="4"
+        <li class="test-item"  status="warning" test-id="1"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>9:22:40 AM</span> / <span>00:00:07:645</span>
+              <span>8:58:47 AM</span> / <span>00:00:08:198</span>
+              <span class="badge warning-bg log float-right">Warning</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-warning">commerceTestCase</h5>
+<span class='badge badge-success'>12.23.2026 8:58:47 AM</span>
+<span class='badge badge-danger'>12.23.2026 8:58:55 AM</span>
+<span class='badge badge-default'>00:00:08:198</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log warning-bg">Warning</span></td>
+        <td>8:58:55 AM</td>
+        <td>
+          Test failed. Retry scheduled.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>8:58:55 AM</td>
+        <td>
+          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
+  (Session info: chrome=159.0.8154.58)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [81118337aae16b01cc094d249f636338, clickElement {id=f.F5EE7BBA3DDDA208F07A0BE0FEEC7347.d.83FF688BCA85188904517F47EBA83E33.e.115}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43839}, goog:processID: 2667, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43839/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on linux (81118337aae16b01cc094d249f636338)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
+Session ID: 81118337aae16b01cc094d249f636338
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">commerceTestCase</p>
+            <p class="text-sm">
+              <span>8:58:47 AM</span> / <span>00:00:09:983</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -229,10 +194,10 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">commerceTestCase</h5>
-<span class='badge badge-success'>12.22.2026 9:22:40 AM</span>
-<span class='badge badge-danger'>12.22.2026 9:22:48 AM</span>
-<span class='badge badge-default'>00:00:07:645</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-success'>12.23.2026 8:58:47 AM</span>
+<span class='badge badge-danger'>12.23.2026 8:58:57 AM</span>
+<span class='badge badge-default'>00:00:09:983</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
@@ -244,9 +209,145 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>9:22:48 AM</td>
+        <td>8:58:57 AM</td>
         <td>
           Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="warning" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">commerceTestCase</p>
+            <p class="text-sm">
+              <span>8:58:57 AM</span> / <span>00:00:06:417</span>
+              <span class="badge warning-bg log float-right">Warning</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-warning">commerceTestCase</h5>
+<span class='badge badge-success'>12.23.2026 8:58:57 AM</span>
+<span class='badge badge-danger'>12.23.2026 8:59:03 AM</span>
+<span class='badge badge-default'>00:00:06:417</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log warning-bg">Warning</span></td>
+        <td>8:59:03 AM</td>
+        <td>
+          Test failed. Retry scheduled.
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>8:59:03 AM</td>
+        <td>
+          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
+  (Session info: chrome=159.0.8154.58)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9241608fbffa07ccca572492b284574b, clickElement {id=f.62962DB0D57D753B6FCE1684B968BB51.d.3717CF7F6240556CD22D1A98E892957C.e.116}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36671}, goog:processID: 3253, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36671/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on linux (9241608fbffa07ccca572492b284574b)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
+Session ID: 9241608fbffa07ccca572492b284574b
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">commerceTestCase</p>
+            <p class="text-sm">
+              <span>8:59:04 AM</span> / <span>00:00:06:173</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">commerceTestCase</h5>
+<span class='badge badge-success'>12.23.2026 8:59:04 AM</span>
+<span class='badge badge-danger'>12.23.2026 8:59:10 AM</span>
+<span class='badge badge-default'>00:00:06:173</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_ff12e4e1-379d-445d-af9f-b18dede64c35.png' src="/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_ff12e4e1-379d-445d-af9f-b18dede64c35.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>8:59:10 AM</td>
+        <td>
+          <textarea readonly class="code-block">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
+  (Session info: chrome=159.0.8154.58)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4607439af23b27ab6607cd5db493fce3, clickElement {id=f.EBB9608DC4DE90028F45D30FC3C61133.d.81328A6812F40DBC5B058F17D2E638B4.e.117}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:39017}, goog:processID: 3467, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:39017/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on linux (4607439af23b27ab6607cd5db493fce3)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
+Session ID: 4607439af23b27ab6607cd5db493fce3
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at com.commerce.pages.HomePage.addProductToCart(HomePage.java:57)
+	at EcommerceTestCases.endToEndTestCaseExceldata.commerceTestCase(endToEndTestCaseExceldata.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
+	at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:105)
+	at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</textarea>
+          
         </td>
       </tr>
   </tbody>
@@ -263,30 +364,79 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 </div>
 <div class="test-content-detail"><div class="detail-body"></div></div>
 </div></div>
-<div class="container-fluid p-4 view dashboard-view">
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">org.openqa.selenium.ElementClickInterceptedException</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>org.openqa.selenium.ElementClickInterceptedException</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>08:59:04 AM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>commerceTestCase</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
 <div class="row">
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Dec 22, 2026 09:22:28 AM</h3>
+<h3>Dec 23, 2026 08:58:47 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Dec 22, 2026 09:22:48 AM</h3>
+<h3>Dec 23, 2026 08:59:10 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>3</h3>
+<h3>2</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>0</h3>
+<h3>1</h3>
 </div></div>
 </div>
 </div>
@@ -302,13 +452,13 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='75%'>
-<b>3</b> tests passed
+<div><small data-tooltip='40%'>
+<b>2</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='0%'><b>0</b> tests failed,
-<b>0</b> skipped, <b data-tooltip='25%'>1</b> others
+<small data-tooltip='20%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='40%'>2</b> others
 </small>
 </div>
 </div>
@@ -325,10 +475,10 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='60%'><b>3</b> events passed</small></div>
+<div><small data-tooltip='28%'><b>2</b> events passed</small></div>
 <div>
-<small data-tooltip='0%'><b>0</b> events failed,
-<b data-tooltip='%'>2</b> others
+<small data-tooltip='14%'><b>1</b> events failed,
+<b data-tooltip='%'>4</b> others
 </small>
 </div>
 </div>
@@ -344,7 +494,7 @@ Session ID: 67601bb6a92e7e0b4f94373a98da77ec
 </div></div>
 <script>
 var timeline = {
-"commerceTestCase":10.693,"commerceTestCase":11.549,"commerceTestCase":11.838,"commerceTestCase":7.645
+"commerceTestCase":10.006,"commerceTestCase":8.198,"commerceTestCase":9.983,"commerceTestCase":6.417,"commerceTestCase":6.173
 };
 </script>
 <div class="row">
@@ -383,9 +533,9 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 3,
-failParent: 0,
-warningParent: 1,
+passParent: 2,
+failParent: 1,
+warningParent: 2,
 skipParent: 0,
 childCount: 5,
 passChild: 0,
@@ -400,11 +550,11 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 3,
-failEvents: 0,
-warningEvents: 1,
+passEvents: 2,
+failEvents: 1,
+warningEvents: 2,
 skipEvents: 0,
-infoEvents: 1
+infoEvents: 2
 };
 </script>        </div>
       </div>
