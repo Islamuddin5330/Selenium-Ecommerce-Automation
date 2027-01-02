@@ -35,7 +35,7 @@
 <a href="#"><span class="badge badge-primary"></span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Jan 1, 2027 10:02:12 AM</span></a>
+<a href="#"><span class="badge badge-primary">Jan 2, 2027 09:28:32 AM</span></a>
 </li>
 </ul>
 </div>
@@ -45,11 +45,6 @@
 <li class="nav-item dropdown" onclick="toggleView('test-view')">
 <a id="nav-test" class="dropdown-toggle" href="#">
 <span class="ico"><i class="fa fa-list"></i></span>
-</a>
-</li>
-<li class="nav-item dropdown" onclick="toggleView('exception-view')">
-<a id="nav-exception" class="dropdown-toggle" href="#">
-<span class="ico"><i class="fa fa-bug"></i></span>
 </a>
 </li>
 <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
@@ -72,7 +67,6 @@
 <a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
 <ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
 <a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
-<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
 <a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning"></span></a>
 <div class="dropdown-divider"></div>
 <a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
@@ -81,6 +75,47 @@
 </ul>
 </div>    <div class="test-list-wrapper scrollable">
       <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">commerceTestCase</p>
+            <p class="text-sm">
+              <span>9:28:32 AM</span> / <span>00:00:08:435</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">commerceTestCase</h5>
+<span class='badge badge-success'>01.02.2027 9:28:32 AM</span>
+<span class='badge badge-danger'>01.02.2027 9:28:40 AM</span>
+<span class='badge badge-default'>00:00:08:435</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:28:40 AM</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
         <li class="test-item"  status="warning" test-id="1"
           author=""
           tag=""
@@ -88,7 +123,7 @@
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>10:02:12 AM</span> / <span>00:00:36:176</span>
+              <span>9:28:32 AM</span> / <span>00:00:07:927</span>
               <span class="badge warning-bg log float-right">Warning</span>
             </p>
           </div>
@@ -97,9 +132,9 @@
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:12 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:02:48 AM</span>
-<span class='badge badge-default'>00:00:36:176</span>
+<span class='badge badge-success'>01.02.2027 9:28:32 AM</span>
+<span class='badge badge-danger'>01.02.2027 9:28:40 AM</span>
+<span class='badge badge-default'>00:00:07:927</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -112,16 +147,24 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log warning-bg">Warning</span></td>
-        <td>10:02:48 AM</td>
+        <td>9:28:40 AM</td>
         <td>
           Test failed. Retry scheduled.
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>10:02:48 AM</td>
+        <td>9:28:40 AM</td>
         <td>
-          Failure reason: java.lang.AssertionError: Product not found in cart: White Sport Shoes expected [true] but found [false]
+          Failure reason: org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
+  (Session info: chrome=159.0.8154.112)
+Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
+System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1024-azure', java.version: '21.0.13.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7c493a19c6b1af41375a5d85d69e862d, clickElement {id=f.136F77E05F6D701EFFF1C230295D11E1.d.A6BB4ABDA1D27FC1916C5CD1E62D47DA.e.96}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.112, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:43529}, goog:processID: 2421, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:43529/devtoo..., se:cdpVersion: 159.0.8154.112, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on linux (7c493a19c6b1af41375a5d85d69e862d)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
+Session ID: 7c493a19c6b1af41375a5d85d69e862d
         </td>
       </tr>
   </tbody>
@@ -129,25 +172,25 @@
 </div>
           </div>
         </li>
-        <li class="test-item"  status="warning" test-id="2"
+        <li class="test-item"  status="pass" test-id="2"
           author=""
           tag=""
           device="">
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>10:02:12 AM</span> / <span>00:00:36:588</span>
-              <span class="badge warning-bg log float-right">Warning</span>
+              <span>9:28:32 AM</span> / <span>00:00:09:188</span>
+              <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
           <div class="test-contents d-none">
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:12 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:02:48 AM</span>
-<span class='badge badge-default'>00:00:36:588</span>
+<h5 class="test-status text-pass">commerceTestCase</h5>
+<span class='badge badge-success'>01.02.2027 9:28:32 AM</span>
+<span class='badge badge-danger'>01.02.2027 9:28:41 AM</span>
+<span class='badge badge-default'>00:00:09:188</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -159,73 +202,10 @@
   <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
   <tbody>
       <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>10:02:48 AM</td>
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:28:41 AM</td>
         <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>10:02:48 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#pincode"}
-  (Session info: chrome=159.0.8154.58)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1021-aws', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [65a3eb8368de96297635935ae60fc08b, findElement {value=pincode, using=id}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36581}, goog:processID: 3216, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36581/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 65a3eb8368de96297635935ae60fc08b
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="warning" test-id="3"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>10:02:12 AM</span> / <span>00:00:36:500</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:12 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:02:48 AM</span>
-<span class='badge badge-default'>00:00:36:500</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>10:02:48 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>10:02:48 AM</td>
-        <td>
-          Failure reason: org.apache.poi.EmptyFileException: The supplied file was empty (zero bytes long)
+          Test Passed
         </td>
       </tr>
   </tbody>
@@ -240,7 +220,7 @@ Session ID: 65a3eb8368de96297635935ae60fc08b
           <div class="test-detail">
             <p class="name">commerceTestCase</p>
             <p class="text-sm">
-              <span>10:02:48 AM</span> / <span>00:00:07:276</span>
+              <span>9:28:41 AM</span> / <span>00:00:07:414</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -249,9 +229,9 @@ Session ID: 65a3eb8368de96297635935ae60fc08b
 <div class="p-v-10">
 <div class="info">
 <h5 class="test-status text-pass">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:48 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:02:56 AM</span>
-<span class='badge badge-default'>00:00:07:276</span>
+<span class='badge badge-success'>01.02.2027 9:28:41 AM</span>
+<span class='badge badge-danger'>01.02.2027 9:28:48 AM</span>
+<span class='badge badge-default'>00:00:07:414</span>
 &middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
@@ -264,238 +244,9 @@ Session ID: 65a3eb8368de96297635935ae60fc08b
   <tbody>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>10:02:56 AM</td>
+        <td>9:28:48 AM</td>
         <td>
           Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="warning" test-id="5"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>10:02:49 AM</span> / <span>00:00:37:495</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:49 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:03:26 AM</span>
-<span class='badge badge-default'>00:00:37:495</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>10:03:26 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>10:03:26 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: a[data-testid='place-order-btn'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"a[data-testid='place-order-btn']"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1021-aws', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:35225}, goog:processID: 4144, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:35225/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7ab41516d0f607749cbf15cff26f90b9
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="warning" test-id="6"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>10:02:49 AM</span> / <span>00:00:37:249</span>
-              <span class="badge warning-bg log float-right">Warning</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-warning">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:02:49 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:03:26 AM</span>
-<span class='badge badge-default'>00:00:37:249</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log warning-bg">Warning</span></td>
-        <td>10:03:26 AM</td>
-        <td>
-          Test failed. Retry scheduled.
-        </td>
-      </tr>
-      <tr class="event-row">
-        <td><span class="badge log info-bg">Info</span></td>
-        <td>10:03:26 AM</td>
-        <td>
-          Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.cssSelector: a[data-testid='place-order-btn'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"a[data-testid='place-order-btn']"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1021-aws', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36591}, goog:processID: 4199, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36591/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 54ddd684b32ea2c4405e0735280efb5e
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="7"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>10:03:27 AM</span> / <span>00:00:07:090</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:03:27 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:03:34 AM</span>
-<span class='badge badge-default'>00:00:07:090</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>10:03:34 AM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="fail" test-id="8"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">commerceTestCase</p>
-            <p class="text-sm">
-              <span>10:03:27 AM</span> / <span>00:00:06:061</span>
-              <span class="badge fail-bg log float-right">Fail</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-fail">commerceTestCase</h5>
-<span class='badge badge-success'>01.01.2027 10:03:27 AM</span>
-<span class='badge badge-danger'>01.01.2027 10:03:33 AM</span>
-<span class='badge badge-default'>00:00:06:061</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-</div>
-</div>    <div class="row mb-3"><div class="col-md-3">
-    
-
-<img data-featherlight='/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_b5d4b237-81cb-4f0b-b45c-07c8cce113fb.png' src="/home/runner/work/Selenium-Ecommerce-Automation/Selenium-Ecommerce-Automation/src/test/resources/ScreenShot/commerceTestCase_b5d4b237-81cb-4f0b-b45c-07c8cce113fb.png">
-  
-    
-
-    </div></div>
-<div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
-      <tr class="event-row">
-        <td><span class="badge log fail-bg">Fail</span></td>
-        <td>10:03:33 AM</td>
-        <td>
-          <textarea readonly class="code-block">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button class="btn btn-primary addToCart" data-id="36" data-testid="add-to-cart-36" aria-label="Add Black Sandal to cart" title="Add Black Sandal to cart">...</button> is not clickable at point (294, 45). Other element would receive the click: <div class="qa-uheader-inner">...</div>
-  (Session info: chrome=159.0.8154.58)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1021-aws', java.version: '21.0.13.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [56dd0dff15bc3b2d3c9ea148369e3068, clickElement {id=f.8ADA7920E74EC0A63AD737D16DE9F9BC.d.76EC0F87984726530DE734D1EF9AA7C6.e.118}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: /tmp/org.chromium.Chromium....}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:36885}, goog:processID: 4819, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: linux, proxy: Proxy(), se:cdp: ws://localhost:36885/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (X11; Linux x86..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[[[ChromeDriver: chrome on linux (56dd0dff15bc3b2d3c9ea148369e3068)] -> xpath: //div[contains(@class,'product-item')]]] -> xpath: .//button[contains(@class,'btn')]]
-Session ID: 56dd0dff15bc3b2d3c9ea148369e3068
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:689)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at com.commerce.pages.HomePage.addProductToCart(HomePage.java:57)
-	at EcommerceTestCases.endToEndTestCaseExceldata.commerceTestCase(endToEndTestCaseExceldata.java:40)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:280)
-	at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:105)
-	at org.testng.internal.thread.Async$AsyncTask.run(Async.java:34)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</textarea>
-          
         </td>
       </tr>
   </tbody>
@@ -512,79 +263,30 @@ Session ID: 56dd0dff15bc3b2d3c9ea148369e3068
 </div>
 <div class="test-content-detail"><div class="detail-body"></div></div>
 </div></div>
-<div class="test-wrapper row view exception-view attributes-view">
-<div class="test-list">
-<div class="test-list-tools">
-<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
-<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
-</div>
-<div class="test-list-wrapper scrollable">
-<ul class="test-list-item">
-<li class="test-item">
-<div class="test-detail">
-<span class="meta">
-<span class='badge log badge-danger'>1</span>
-</span>
-<p class="name">org.openqa.selenium.ElementClickInterceptedException</p>
-<p class="duration text-sm">1 tests</p>
-</div>
-<div class="test-contents d-none">
-<div class="info">
-<h4>org.openqa.selenium.ElementClickInterceptedException</h4>
-<span status="fail" class='badge log badge-danger'>1 failed</span>
-</div>
-<table class='table table-sm mt-4'>
-<thead>
-<tr>
-<th class="status-col">Status</th>
-<th class="timestamp-col">Timestamp</th>
-<th>TestName</th>
-</tr>
-</thead>
-<tbody>
-<tr class="tag-test-status" status="fail">
-<td><span class="badge log fail-bg">Fail</span></td>
-<td>10:03:27 AM</td>
-<td>
-<a href="#" class="linked" test-id='8' id='8'>commerceTestCase</a>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-</li>
-</ul>
-</div>
-</div>
-<div class="test-content scrollable">
-<div class="test-content-detail">
-<div class="detail-body"></div>
-</div>
-</div>
-</div><div class="container-fluid p-4 view dashboard-view">
+<div class="container-fluid p-4 view dashboard-view">
 <div class="row">
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Jan 1, 2027 10:02:12 AM</h3>
+<h3>Jan 2, 2027 09:28:32 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Jan 1, 2027 10:03:34 AM</h3>
+<h3>Jan 2, 2027 09:28:48 AM</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>2</h3>
+<h3>3</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-fail">Tests Failed</p>
-<h3>1</h3>
+<h3>0</h3>
 </div></div>
 </div>
 </div>
@@ -600,13 +302,13 @@ Session ID: 56dd0dff15bc3b2d3c9ea148369e3068
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='25%'>
-<b>2</b> tests passed
+<div><small data-tooltip='75%'>
+<b>3</b> tests passed
 </small>
 </div>
 <div>
-<small data-tooltip='12%'><b>1</b> tests failed,
-<b>0</b> skipped, <b data-tooltip='62%'>5</b> others
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='25%'>1</b> others
 </small>
 </div>
 </div>
@@ -623,10 +325,10 @@ Session ID: 56dd0dff15bc3b2d3c9ea148369e3068
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='15%'><b>2</b> events passed</small></div>
+<div><small data-tooltip='60%'><b>3</b> events passed</small></div>
 <div>
-<small data-tooltip='7%'><b>1</b> events failed,
-<b data-tooltip='%'>10</b> others
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>2</b> others
 </small>
 </div>
 </div>
@@ -642,7 +344,7 @@ Session ID: 56dd0dff15bc3b2d3c9ea148369e3068
 </div></div>
 <script>
 var timeline = {
-"commerceTestCase":36.176,"commerceTestCase":36.588,"commerceTestCase":36.5,"commerceTestCase":7.276,"commerceTestCase":37.495,"commerceTestCase":37.249,"commerceTestCase":7.09,"commerceTestCase":6.061
+"commerceTestCase":8.435,"commerceTestCase":7.927,"commerceTestCase":9.188,"commerceTestCase":7.414
 };
 </script>
 <div class="row">
@@ -681,9 +383,9 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 2,
-failParent: 1,
-warningParent: 5,
+passParent: 3,
+failParent: 0,
+warningParent: 1,
 skipParent: 0,
 childCount: 5,
 passChild: 0,
@@ -698,11 +400,11 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 2,
-failEvents: 1,
-warningEvents: 5,
+passEvents: 3,
+failEvents: 0,
+warningEvents: 1,
 skipEvents: 0,
-infoEvents: 5
+infoEvents: 1
 };
 </script>        </div>
       </div>
